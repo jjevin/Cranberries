@@ -1,0 +1,16 @@
+Package: Cranberries
+Title: Wrapper for USDA NASS cranberry metrics
+Version: 0.0.0.9000
+Authors@R: 
+    person("Kevin", "Fritz", , "kevfritz1@gmail.com", role = c("aut", "cre"))
+Description: Provides access to preprocessed USDA NASS cranberry metrics as R data files
+License: MIT + file LICENSE
+Suggests: 
+    testthat (>= 3.0.0)
+Config/roxygen2/version: 8.1.1
+Config/testthat/edition: 3
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Depends: 
+    R (>= 3.5)
+LazyData: true

@@ -1,0 +1,44 @@
+---
+format:
+  gfm:
+    default-image-extension: ""
+---
+
+<!-- README.md is generated from README.qmd. Please edit that file -->
+
+```{r}
+#| include: false
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>",
+  fig.path = "man/figures/README-",
+  out.width = "100%"
+)
+```
+
+# Cranberries
+
+<!-- badges: start -->
+[![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
+[![CRAN status](https://www.r-pkg.org/badges/version/Cranberries)](https://CRAN.R-project.org/package=Cranberries)
+<!-- badges: end -->
+
+The goal of Cranberries is to ...
+
+## Installation
+
+You can install the development version of Cranberries like so:
+
+``` r
+# install.packages("pak")
+pak::pak("your-github-username/Cranberries")
+```
+
+## Example
+
+This is a basic example which shows you how to solve a common problem:
+
+```{r}
+library(Cranberries)
+head(cranberry_sales)
+```
