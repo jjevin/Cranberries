@@ -20,23 +20,25 @@ knitr::opts_chunk$set(
 
 <!-- badges: start -->
 [![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
-[![CRAN status](https://www.r-pkg.org/badges/version/Cranberries)](https://CRAN.R-project.org/package=Cranberries)
+<!-- [![CRAN status](https://www.r-pkg.org/badges/version/Cranberries)](https://CRAN.R-project.org/package=Cranberries) -->
 <!-- badges: end -->
 
-The goal of Cranberries is to ...
+The goal of Cranberries is to provide access to preprocessed USDA NASS cranberry metrics as R data files.
 
 ## Installation
 
 You can install the development version of Cranberries like so:
 
 ``` r
-# install.packages("pak")
-pak::pak("your-github-username/Cranberries")
+# install using pak
+pak::pak("jjevin/Cranberries")
+# or with devtools
+devtools::install_github("jjevin/Cranberries")
 ```
 
 ## Example
 
-This is a basic example which shows you how to solve a common problem:
+Loading the Cranberries library gets you access to data frames concerning state-level cranberry production and sales.
 
 ```{r}
 library(Cranberries)
